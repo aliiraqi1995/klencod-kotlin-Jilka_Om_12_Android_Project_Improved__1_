@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_cream">#F4EDE0</color>
+    <color name="card_ivory">#FCF8F0</color>
+    <color name="brown_dark">#3E2723</color>
+    <color name="brown_btn">#5D3A28</color>
+    <color name="brown_light">#8D6E63</color>
+    <color name="text_primary">#2B1B17</color>
+    <color name="text_secondary">#6D584F</color>
+    <color name="stone_p1">#C62828</color>
+    <color name="stone_p2">#1565C0</color>
+    <color name="gold_accent">#D4A017</color>
+    <color name="mill_glow">#2E7D32</color>
+    <color name="white">#FFFFFF</color>
+    <color name="border_tan">#D7C9B8</color>
+</resources>

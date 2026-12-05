@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">جلكة ام 12</string>
+    <string name="title_jilka">الچلكة</string>
+    <string name="subtitle_jilka">الچلكة أم ١٢ — ثلاث مربعات متداخلة</string>
+
+    <string name="btn_start_game">ابدأ اللعب</string>
+    <string name="btn_settings">الإعدادات</string>
+    <string name="btn_how_to_play">كيفية اللعب</string>
+    <string name="btn_about">حول المطور</string>
+    <string name="btn_exit">خروج</string>
+
+    <string name="mode_vs_ai">اللعب مع الجهاز</string>
+    <string name="mode_vs_ai_desc">تحدَّ الذكاء الاصطناعي بمستويات سهل ومتوسط وصعب</string>
+    <string name="mode_two_players">لاعبان على نفس الشاشة</string>
+    <string name="mode_two_players_desc">العب وجهاً لوجه مع صديقك على نفس الجهاز</string>
+    <string name="mode_wifi_lan">لعب عبر Wi-Fi / LAN</string>
+    <string name="mode_wifi_lan_desc">بحث تلقائي أو إدخال IP للعب على نفس الشبكة بدون إنترنت</string>
+
+    <string name="difficulty_label">مستوى صعوبة الجهاز</string>
+    <string name="diff_easy">سهل</string>
+    <string name="diff_medium">متوسط</string>
+    <string name="diff_hard">صعب</string>
+
+    <string name="pref_sound">تشغيل الصوت (النقر، الرص، الإقصاء)</string>
+    <string name="pref_vibration">تشغيل الاهتزاز اللمسي</string>
+
+    <string name="about_title">حول المطور واللعبة</string>
+    <string name="about_developer_name">علي زيد العنبكي</string>
+    <string name="about_description">المطور علي زيد العنبكي هو من أنشأ هذه اللعبة الشهيرة القديمة في العراق بنظام چلكة أم ١٢ بقوانينها الحماسية، لتعود إلى الشاشة بنفس روح التحدي والذكاء.</string>
+    <string name="about_req">متطلبات التشغيل: أندرويد ١٢ فما فوق (Android 12+)</string>
+</resources>
